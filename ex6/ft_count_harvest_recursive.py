@@ -5,6 +5,6 @@ def print_days(day, limit) -> None:
 
 
 def ft_count_harvest_recursive() -> None:
-    limit = input("Days until harvest:")
-    print_days(0, int(limit))
+    limit = input("Days until harvest: ")
+    print_days(1, int(limit))
     print("Harvest time!")
